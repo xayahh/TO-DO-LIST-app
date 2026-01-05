@@ -30,7 +30,6 @@ public class TodoItem {
         this.completed = !this.completed;
     }
 
-    // CSV: name,completed,yyyy-MM-dd
     public String toCsv() {
         return name + "," + completed + "," + dueDate;
     }
@@ -47,3 +46,4 @@ public class TodoItem {
         );
     }
 }
+

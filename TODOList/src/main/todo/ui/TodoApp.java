@@ -30,7 +30,6 @@ public class TodoApp extends JFrame {
     private TableColumn dueDateColumn;
     private TableColumn completedColumn;
 
-    // Input fields
     private final JTextField nameField = new JTextField();
     private final JDatePickerImpl datePicker;
 
@@ -251,4 +250,5 @@ public class TodoApp extends JFrame {
         return 0;
     }
 }
+
 
